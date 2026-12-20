@@ -1,0 +1,16 @@
+{
+  "name": "shop-api",
+  "version": "1.4.0",
+  "description": "Order and product API for a small online shop",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests",
+    "report": "python scripts/sales_report.py"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "bcryptjs": "^2.4.3"
+  }
+}

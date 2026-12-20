@@ -1,0 +1,14 @@
+{
+  "name": "code0-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Code0 Explorer: an AI codebase explorer with grounded, verifiable answers.",
+  "scripts": {
+    "postinstall": "npm install --prefix server && npm install --prefix client",
+    "dev": "npm run dev --prefix server",
+    "start": "npm run build && npm start --prefix server",
+    "build": "npm run build --prefix client",
+    "test": "npm test --prefix server"
+  },
+  "engines": { "node": ">=18.17" }
+}
