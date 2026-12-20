@@ -112,3 +112,4 @@ code0-explorer/
 - **GitHub import says 403/rate limit:** add a GitHub token in Settings.
 - **AI errors:** use **Settings → Test connection**. If the provider fails, the chat falls back to the index engine and shows why.
 - **Index out of date:** the app detects edited files. Click **Re-index**.
+# code0-explorer
