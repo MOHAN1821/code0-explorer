@@ -9,6 +9,25 @@ OpenAI / Anthropic / any OpenAI-compatible AI provider · GitHub REST API · Bab
 
 ---
 
+## Screenshots
+
+Real output from a local run on the bundled `shop-api` sample repository (index engine, no AI key).
+
+| | |
+|---|---|
+| **Dashboard**: repositories, files, languages, AI queries and findings at a glance | **Recent activity**: indexing, questions asked and their confidence |
+| ![Dashboard](docs/screenshots/01-dashboard.png) | ![Dashboard activity](docs/screenshots/02-dashboard-activity.png) |
+| **Repositories**: index the sample, a local folder or a GitHub repo; shows files, symbols, calls, routes and issues | **Ask the Code**: answers with numbered source chips; clicking one opens the verified source on the right |
+| ![Repositories](docs/screenshots/03-repositories.png) | ![Ask the Code](docs/screenshots/04-ask-the-code.png) |
+| **Codebase Explorer**: file tree, code, symbols, imports and "imported by" | **Trust Probe**: each statement in an answer checked against the index (15 supported, 0 unsupported) |
+| ![Codebase Explorer](docs/screenshots/05-codebase-explorer.png) | ![Trust Probe](docs/screenshots/06-trust-probe.png) |
+| **Metrics**: indexing time, language distribution, evidence coverage | **Metrics**: response time, answer confidence, complexity and query history |
+| ![Metrics](docs/screenshots/07-metrics.png) | ![Metrics history](docs/screenshots/08-metrics-history.png) |
+| **Settings**: AI provider, GitHub connection and account | |
+| ![Settings](docs/screenshots/09-settings.png) | |
+
+---
+
 ## Run it
 
 Requires **Node.js 18.17+**. MongoDB and an AI key are optional.
@@ -112,4 +131,3 @@ code0-explorer/
 - **GitHub import says 403/rate limit:** add a GitHub token in Settings.
 - **AI errors:** use **Settings → Test connection**. If the provider fails, the chat falls back to the index engine and shows why.
 - **Index out of date:** the app detects edited files. Click **Re-index**.
-# code0-explorer
